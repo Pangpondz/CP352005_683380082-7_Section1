@@ -1,1 +1,4 @@
-
+git mv ASS01 ASSIGNMENTS/ASS01
+git mv ASS02 ASSIGNMENTS/ASS02
+git commit -m "Move ASS01 and ASS02 under ASSIGNMENTS"
+git push
