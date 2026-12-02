@@ -1,6 +1,1 @@
-mkdir -p ASSIGNMENTS
-git mv ASS01 ASSIGNMENTS/ASS01
-git mv ASS02 ASSIGNMENTS/ASS02
-git add ASSIGNMENTS
-git commit -m "Move assignments into ASSIGNMENTS"
-git push
+
