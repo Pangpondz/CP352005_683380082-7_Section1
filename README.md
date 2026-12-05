@@ -45,7 +45,7 @@ CP352005_68XXXXXXX-X/
 ### 1. การบ้าน (Assignments)
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
+| **ASS01** | Assignment 1: Introduction to Network Topology | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
 | **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
